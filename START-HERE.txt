@@ -1,0 +1,30 @@
+DALJEET KAUR PORTFOLIO - GITHUB PAGES SETUP
+
+No ChatGPT or GitHub integration is needed.
+
+1. Extract this ZIP on your computer.
+2. Sign in at github.com.
+3. Create a PUBLIC repository named YOUR-USERNAME.github.io.
+   Replace YOUR-USERNAME with your actual GitHub username.
+   If this repository already exists, use it only if you intend to update its website.
+   Enable Add README while creating the repository so it starts with a main branch.
+4. Open the repository and select Add file > Upload files.
+5. Drag the CONTENTS of the extracted folder into the upload area.
+   Upload index.html, style.css, app.js and the entire assets folder.
+   Keep index.html at the top level. Do not upload the ZIP itself.
+   The assets folder must remain named assets with its files inside it.
+6. Save the files to the main branch using the commit controls shown on GitHub.
+7. Open Settings > Pages.
+8. Under Build and deployment, set Source to Deploy from a branch.
+9. Select main and / (root), then Save.
+10. Allow up to 10 minutes, then return to Settings > Pages and select Visit site.
+
+Your website address will be https://YOUR-USERNAME.github.io/.
+A public repository and the published website can be viewed by anyone.
+
+The files in this ZIP preserve the existing portfolio and original CV download.
+Your existing published portfolio remains available while you complete these steps.
+
+Official instructions:
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
