@@ -12,3 +12,33 @@
 @media(max-width:1150px){.hero-actions{gap:16px}.hero-actions .button{padding-inline:17px}.hero{gap:35px}.experience-row{grid-template-columns:150px 180px 1fr}.focus-inner{gap:20px}.focus-inner>span+span:before{margin-right:14px}.hero-intro{font-size:19px}}
 @media(max-width:900px){.hero{grid-template-columns:1.1fr 1fr}.hero .eyebrow{font-size:10px}.hero-note{font-size:12px}.hero-description{font-size:15px}.experience-row{grid-template-columns:135px 155px 1fr}.section-heading{align-items:flex-start}.expertise-grid{gap:22px}.expertise-grid article+article{padding-left:22px}.focus-inner>span{font-size:12px}.expertise-grid ul{font-size:13px}.hero-art{height:500px}.sheet-row{font-size:11px}.sheet-pill{font-size:9px}.sheet-title{font-size:12px}.hero-intro{font-size:18px}.expertise-grid li:before{top:14px}.qualifications .eyebrow{font-size:10px}.earlier-heading{display:block}.earlier-heading p{max-width:none;margin-top:8px}}
 @media(max-width:680px){.hero{min-height:auto}.hero .eyebrow{font-size:10px}.hero-intro{font-size:19px}.hero-description{font-size:16px}.hero-actions{gap:13px}.hero-actions .button{font-size:13px;padding-inline:14px}.hero-actions .text-link{font-size:13px}.hero-note{font-size:12px}.hero-art{height:420px}.assessment-sheet{left:27px;right:27px;padding-inline:18px}.sheet-title{font-size:14px}.sheet-row{font-size:12px}.sheet-pill{font-size:10px}.experience-row{grid-template-columns:1fr}.focus-inner>span{font-size:14px}.expertise-grid ul{font-size:14px}.expertise-grid li:before{top:15px}.work-meta{gap:12px}.work-contribution .eyebrow{font-size:11px}.cert-top .eyebrow{font-size:11px}.qualification-group>h3{font-size:12px}.hero-note .note-divider{display:none}.hero-note>span{max-width:300px}.contact-email{font-size:23px}.site-footer{font-size:11px}}
+
+/* Frameworks, privacy and basic security tooling. */
+.security-skills{margin-top:55px;padding-top:43px;border-top:1px solid #496759}
+.security-skills-heading .eyebrow{margin-bottom:13px}
+.security-skills-heading h3{font-size:27px;line-height:1.4;font-weight:600;letter-spacing:-.7px;margin:0 0 28px;color:#f3f7ed}
+.security-capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.security-capabilities h4{font-size:16px;line-height:1.6;font-weight:600;margin-bottom:10px;color:#eef5e8}
+.security-capabilities p{font-size:16px;line-height:1.8;color:#bed0c2;margin-bottom:0}
+.security-toolkit{margin-top:35px;padding:28px 30px 30px;background:#204c3e;border:1px solid #52725d;border-radius:5px}
+.toolkit-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:12px}
+.toolkit-heading h3{font-size:20px;line-height:1.5;font-weight:600;margin:0;color:#f3f7ed;letter-spacing:-.4px}
+.learning-label{font-size:12px;letter-spacing:1px;line-height:1.6;color:#e3f1cc;border:1px solid #829d71;background:#2e5942;border-radius:3px;padding:4px 9px;white-space:nowrap}
+.toolkit-intro{font-size:16px;line-height:1.8;color:#c7d9c9;max-width:780px;margin-bottom:25px}
+.security-tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.security-tool-grid article+article{padding-left:26px;border-left:1px solid #52725d}
+.security-tool-grid a{display:inline-block;color:#d1edb1;font-size:16px;font-weight:600;line-height:1.6;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#86a776}
+.security-tool-grid a:hover{text-decoration-color:#d1edb1;color:#f3f7ed}
+.security-tool-grid p{font-size:16px;line-height:1.8;color:#c7d9c9;margin:10px 0 0}
+.expertise-grid li{line-height:1.9;margin-bottom:6px}
+@media(max-width:900px){.security-capabilities{gap:24px}.security-skills-heading h3{font-size:25px}.security-toolkit{padding:25px}.security-tool-grid{gap:22px}.security-tool-grid article+article{padding-left:22px}}
+@media(max-width:680px){.security-skills{margin-top:38px;padding-top:32px}.security-skills-heading h3{font-size:25px;line-height:1.45;margin-bottom:24px}.security-skills-heading .eyebrow{font-size:11px}.security-capabilities{display:block}.security-capabilities article+article{margin-top:23px}.security-capabilities h4{font-size:16px;margin-bottom:8px}.security-toolkit{margin-top:28px;padding:23px 20px}.toolkit-heading{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:16px}.toolkit-heading h3{font-size:21px}.learning-label{font-size:11px}.toolkit-intro{font-size:16px;margin-bottom:23px}.security-tool-grid{display:block}.security-tool-grid article+article{padding-left:0;border-left:0;border-top:1px solid #52725d;padding-top:22px;margin-top:22px}.security-tool-grid a{font-size:17px}.security-tool-grid p{font-size:16px;margin-top:8px}.expertise-grid li{line-height:2;margin-bottom:4px}}
+
+.security-skills{margin-top:35px;padding-top:0;border-top:0}.security-toolkit{margin-top:0}
+
+.soc-contribution{grid-column:1/-1;padding:27px 31px 28px;border-top:1px solid #dce4de;background:#f4f7f1}
+.soc-contribution .eyebrow{font-size:12px;letter-spacing:1.25px;margin-bottom:12px;color:#536b50}
+.soc-contribution h4{font-size:19px;font-weight:600;letter-spacing:-.3px;line-height:1.6;margin:0 0 13px}
+.soc-contribution ul{padding-left:20px;margin:0;color:#50634e;font-size:16px;line-height:1.85}
+.soc-contribution li+li{margin-top:8px}
+@media(max-width:680px){.soc-contribution{padding:25px 24px}.soc-contribution .eyebrow{font-size:11px}.soc-contribution h4{font-size:18px}.soc-contribution ul{font-size:16px}}
